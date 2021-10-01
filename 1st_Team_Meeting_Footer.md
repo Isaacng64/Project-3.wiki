@@ -1,3 +1,21 @@
+Meeting 10/1/2021
+
+Andrew showed ERD
+- ERD shown on "package-discussion" channel
+
+Potentially divide into groups
+- 2 people on cord book
+- 6 people for instruments UI (2 people per instrument) 
+   - Might need more
+- 2 people for sound, metronome, autoplayer
+- 3 people for song database, write songs and measure UI
+
+Take some time to think about what team you would like to go to.
+- There's a form posted on the project 3 channel to vote on what you'll like to do
+Right now we will be in the teams that we are in now and then once we'll divide out accordingly
+
+___________________________________________________________________________________________________________________________________________
+Meeting 9/29/2021
 PROJECT SET UP
 
 Git Hub
