@@ -14,6 +14,11 @@ Take some time to think about what team you would like to go to.
 - There's a form posted on the project 3 channel to vote on what you'll like to do
 Right now we will be in the teams that we are in now and then once we'll divide out accordingly
 
+Wireframe Team
+- Joseph showed us the wireframe 
+- Piano will take majority of the page
+- Chord/key book on the bottom
+
 ___________________________________________________________________________________________________________________________________________
 Meeting 9/29/2021
 PROJECT SET UP
