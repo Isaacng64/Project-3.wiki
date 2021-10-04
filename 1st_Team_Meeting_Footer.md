@@ -1,13 +1,30 @@
 10/04/2021
 
 Scrum Meeting
+- Client Meeting Team
+  - Meet with client to clarify questions regarding the project
 
-Client meeting team meet with the client today to answer questions
-- Questions and answers can be found below.
+- Styles Team
+  - Created Kanban Board for styles team 
+  - Working on style guide
+    - HTML, Apex - In progress
+    - CSS, JavaScript - Completed
 
-Regarding requirements 
-- Not every single requirement is necessarily need.
-- Aim to meet the essential requirements 
+- Wireframe team
+  - All questions answered 
+  - Will develop a wireframe and get approved by client
+
+- Package team
+  - Working in progress which was discussed on Friday
+
+Team Meeting 
+
+- Client meeting team meet with the client today to answer questions
+  - Questions and answers can be found below.
+
+- Regarding requirements 
+  - Not every single requirement is necessarily need.
+  - Aim to meet the essential requirements 
 
 Answers to questions:
 
