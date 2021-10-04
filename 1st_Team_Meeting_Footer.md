@@ -1,3 +1,34 @@
+10/04/2021
+
+Scrum Meeting
+
+Client meeting team meet with the client today to answer questions
+- Questions and answers can be found below.
+
+Regarding requirements 
+- Not every single requirement is necessarily need.
+- Aim to meet the essential requirements 
+
+Answers to questions:
+
+SOUND FILE FORMAT: Sounds will be provided in the form of a zip file. Each note for each instrument will be labelled seperately.
+
+AUTOSTRUMMER: Autostrummer should be on each instrument page. User should be able to assign a chord to it and then set it to play on a loop until changed. Make the instrument visually show itself playing if possible.
+
+REFERENCE BOOKS: Reference books should be context aware. The full complete thing should have its own tab, but on each instrument page, there should also be an icon to call up the relevant section in a pop-up window.
+
+MOBILE-FRIENDLY REQUIREMENTS: Would be nice but is low-priority.
+
+NEW REQUIREMENT: Add musical tabs to the guitar section, as an alternative option to music sheets.
+
+DISCLAIMER HE DECIDED WE NEEDED: Not all of the requirements necessarily need to go into the actual project. What we actually do is sort out which ones we are currently capable of doing, make those components for the first iteration of the site, and slate everything else for a hypothetical "next iteration"
+
+Additional notes: "Make the instrument visually show itself playing" can be accomplished by simply highlighting the relevant string on the guitar and the frets. You do not need to actually animate the instrument playing.
+
+Musical tabs should be able to be saved by users and should be able to be uploaded so that other users can view them. Moderators should use an approval process to choose tabs to highlight, and users should be able to filter out unapproved tabs when browsing uploaded tabs.
+
+___________________________________________________________________________________________________________________________________________
+
 Meeting 10/1/2021
 
 Andrew showed ERD
