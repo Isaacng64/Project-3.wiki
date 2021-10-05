@@ -1,3 +1,13 @@
+10/05/2021
+
+Scrum Meeting
+
+- Style team
+  - Finishing up on style guide
+  - Makings small and final changes.
+ 
+___________________________________________________________________________________________________________________________________________
+
 10/04/2021
 
 Scrum Meeting
