@@ -94,6 +94,31 @@ Wireframe Team
 - Piano will take majority of the page
 - Chord/key book on the bottom
 
+Feature Teams (Still Subject to Change):
+
+Chord Book:
+- Jordan Steltz
+- Ryan
+
+Instruments:
+- William Edward
+- Shawn Ijaz
+- John Bush
+- Isaac Lopez
+- Vicky P
+- Sarah Gillogly
+
+Song Composer/Database:
+- Josh C
+- Joshua Jones
+- Bo
+- John J
+
+Sound Player/Autoplayer
+- Joseph W
+- Joseph Linthicum
+- Andrew
+
 ___________________________________________________________________________________________________________________________________________
 TEAM MEETING 9/29/2021
 PROJECT SET UP
