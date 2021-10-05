@@ -1,14 +1,31 @@
-10/05/2021
+TEAM MEETING 10/05/2021
 
 Scrum Meeting
 
 - Style team
   - Finishing up on style guide
   - Makings small and final changes.
+
+- Package team
+  - Might end up with 8 packages 
+  - This is pretty much finalized but still in discussion
+
+- Client Meeting Team
+  - Answered yesterday's questions 
+  - More questions needs to be asked to client
+  - Any additional questions, 
+
+- Wireframe team
+  - Finished the wireframe, will be showing it to the client. 
+
+Team Deadline 
+  - 10/12/2021 - have some things functional
+  - 10/14/2021 - Meet with client as a team to show what's accomplished and what else should be added
+  - 10/19/2021 - Have a code freeze.
  
 ___________________________________________________________________________________________________________________________________________
 
-10/04/2021
+TEAM MEETING 10/04/2021
 
 Scrum Meeting
 - Client Meeting Team
@@ -56,7 +73,7 @@ Musical tabs should be able to be saved by users and should be able to be upload
 
 ___________________________________________________________________________________________________________________________________________
 
-Meeting 10/1/2021
+TEAM MEETING 10/1/2021
 
 Andrew showed ERD
 - ERD shown on "package-discussion" channel
@@ -78,7 +95,7 @@ Wireframe Team
 - Chord/key book on the bottom
 
 ___________________________________________________________________________________________________________________________________________
-Meeting 9/29/2021
+TEAM MEETING 9/29/2021
 PROJECT SET UP
 
 Git Hub
