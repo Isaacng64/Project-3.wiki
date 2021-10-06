@@ -1,3 +1,26 @@
+TEAM MEETING 10/6/2021
+
+Scrum Meeting
+
+- Instruments 
+  - Team leader: Sarah
+  - Everyone was studying for PD1
+  - Half day study, half day project
+
+- Song database 
+  - No roadblocks 
+  - Some clarification needed from wireframe team
+
+- Chord book 
+  - Work load split up
+  - studying and project work
+
+- Sound player
+  - Study in morning 
+  - Work in the afternoon
+  - Next goal is the auto strummer
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/05/2021
 
 Scrum Meeting
