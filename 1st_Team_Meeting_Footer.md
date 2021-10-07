@@ -1,3 +1,26 @@
+TEAM MEETING 10/7/2021
+
+Scrum Meeting
+
+- Instruments
+  - PD1 prep
+  - Project work
+  - Setting up LWC local server
+
+- Song Database
+  - Working on tab features
+
+- Chord Book
+  - PD1 prep
+  - Planning components
+  - Plan to make more progress on components
+
+- Sound Player
+  - PD1 prep
+  - Working on sounds 
+  - Working on metronome
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/6/2021
 
 Scrum Meeting
