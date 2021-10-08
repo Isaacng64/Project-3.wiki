@@ -1,3 +1,31 @@
+TEAM MEETING 10/8/2021
+
+Scrum Meeting
+
+- Instruments
+  - Portfolio
+  - Project improvement 
+  - Studying for PD1
+
+- Song Database
+  - Project development
+  - Testing and fixing some errors
+
+- Chord Book
+  - Started working on cord book
+  - Getting main framework done
+  - Good position for meeting Tuesday deadline
+  - PD1 prep and more project work
+
+- Sound Player
+  - On track for Tuesday deadline
+  - Made progress on auto strummer
+  - Working on metronome
+
+Side note:
+  - Finish portfolio
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/7/2021
 
 Scrum Meeting
