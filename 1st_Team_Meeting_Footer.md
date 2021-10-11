@@ -1,3 +1,26 @@
+TEAM MEETING 10/11/2021
+
+Scrum Meeting
+
+- Instruments
+  - UI in progress
+  - Study for PD1
+  - Work on project
+
+- Song Database
+  - Back end and Front end set up
+  - touching up on some UI
+  - Additional touch ups for other functionality 
+
+- Chord Book
+  - Studying for PD1
+  - Progress on project
+
+- Sound Player
+  - Good project on metronome 
+  - Road block on playing sound
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/8/2021
 
 Scrum Meeting
