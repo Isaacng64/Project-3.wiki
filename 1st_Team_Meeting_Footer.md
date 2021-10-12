@@ -1,3 +1,19 @@
+TEAM MEETING UPDATE 10/12/2021
+
+Updates
+- Each team showed what progress they made so far
+
+What's needed:
+- Needing someone to put everything together in a UI framework 
+  - Bo Kang volunteered 
+- Help out other teammates as needed if you have nothing to do
+
+Deadlines
+- Friday 
+  - Get functionality finished by Friday for client meeting.
+- Client meeting 
+  - Friday 4:00PM EST
+___________________________________________________________________________________________________________________________________________
 TEAM MEETING 10/12/2021
 
 Scrum Meeting
