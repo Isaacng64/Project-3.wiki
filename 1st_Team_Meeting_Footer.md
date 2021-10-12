@@ -1,3 +1,31 @@
+TEAM MEETING 10/12/2021
+
+Scrum Meeting
+
+- Instruments
+  - Great progress on guitar (Thanks for Joshua help)
+  - Working on Styling
+  - Piano almost done with one octave remaining
+  - Working on UI on piano
+
+- Song Database
+  - Functional portion working 
+  - Working on styling
+  - Working on packages
+
+- Chord Book
+  - Finished basic functionality
+  - Final touches on styling 
+
+- Sound Player
+  - Finished their progress
+  - Waiting on Guitar strummer
+
+Note:
+  - If finished with your task. Try to help out other teams as needed. 
+    - Instruments team might need to most help.
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/11/2021
 
 Scrum Meeting
