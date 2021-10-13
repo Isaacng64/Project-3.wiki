@@ -1,3 +1,22 @@
+TEAM MEETING UPDATE 10/13/2021
+
+Scrum Meeting
+
+- Instruments
+  - Added static resource for Base and Guitar
+  - Working on portfolio
+  - Plan on packages
+
+- Song Database
+  - Basic functionality is finished
+  - Working on packages 
+
+- Chord Book
+  - Planning on some functionality
+
+- Song Player
+  - Getting ready to connect sound to instruments
+___________________________________________________________________________________________________________________________________________
 TEAM MEETING UPDATE 10/12/2021
 
 Updates
