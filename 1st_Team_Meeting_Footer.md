@@ -19,6 +19,14 @@ Scrum Meeting
 
 Retrospective 
 - Everyone talked about what they worked on since the start of the project
+  - Most had a hard time figuring out how to start the project
+  - Portfolio
+  - PD1 prep
+  - Good progress overall
+
+Note:
+- Set deadlines for your team
+- If you have nothing to do, ask around and see where you can help
 ___________________________________________________________________________________________________________________________________________
 TEAM MEETING UPDATE 10/12/2021
 
