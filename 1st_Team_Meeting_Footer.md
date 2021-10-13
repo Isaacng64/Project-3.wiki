@@ -16,6 +16,9 @@ Scrum Meeting
 
 - Song Player
   - Getting ready to connect sound to instruments
+
+Retrospective 
+- Everyone talked about what they worked on since the start of the project
 ___________________________________________________________________________________________________________________________________________
 TEAM MEETING UPDATE 10/12/2021
 
