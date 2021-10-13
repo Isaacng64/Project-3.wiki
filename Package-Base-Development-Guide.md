@@ -8,23 +8,23 @@ Creating a package
 2. Enable Dev Hub from the settings. 
 3. In vs code create a project using SFDX and authorize the dev hub. 
 4. Create scratch org from the project. 
-5. Create the package using the command line: sfdx force\:package:create -n PackageName -t Unlocked -r Path -d "Description"
+5. Create the package using the command line: sfdx force: package:create -n PackageName -t Unlocked -r Path -d "Description"
 6. Change the default to true for the package created in sfdx-project.json. 
 7. Delete forceapp. 
 
 Versioning Package
 
 1. Push and pull any changes. 
-2. Version the package using the command line: sfdx force:package:version:create -p Package -x -w 10
+2. Version the package using the command line: sfdx force: package:version:create -p Package -x -w 10
 
 Releasing Package 
 
-1. Release the package using the command line: sfdx force:package:version:promote --package "PackageName@<version>
+1. Release the package using the command line: sfdx force: package:version:promote --package "PackageName@<version>
 -- <version> example: 1.3.0-7
 
 Installing Package
 
-1. Install the package using the command line: sfdx force:package:install --package "PackageName@<version> --targetusername jaredn@salesforce.com
+1. Install the package using the command line: sfdx force: package:install --package "PackageName@<version> --targetusername jaredn@salesforce.com
 
 Alternate solution: 
 
