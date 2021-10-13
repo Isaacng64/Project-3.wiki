@@ -8,7 +8,7 @@ Creating a package
 2. Enable Dev Hub from the settings. 
 3. In vs code create a project using SFDX and authorize the dev hub. 
 4. Create scratch org from the project. 
-5. Create the package using the command line: sfdx force:package:create -n PackageName -t Unlocked -r Path -d "Description"
+5. Create the package using the command line: sfdx force\:package:create -n PackageName -t Unlocked -r Path -d "Description"
 6. Change the default to true for the package created in sfdx-project.json. 
 7. Delete forceapp. 
 
