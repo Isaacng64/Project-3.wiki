@@ -1,3 +1,26 @@
+TEAM MEETING UPDATE 10/14/2021
+
+Scrum Meeting
+
+- Instruments
+  - Packages
+  - More UI Customization
+  - Portfolio/Studying 
+  - Roadblock
+    - Overlaying elements in LWC
+
+- Song Database
+  - Integrate functionality on audio
+
+- Cord Book
+  - Worked on client feedback 
+  - Working on more resources on instruments
+
+- Song Player
+  - Implement client feedback on metronome
+  - Integrated audio package for piano
+  - Next step: Testing for JS and rest of collaboration
+___________________________________________________________________________________________________________________________________________
 TEAM MEETING UPDATE 10/13/2021
 
 Scrum Meeting
