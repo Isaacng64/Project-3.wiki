@@ -1,5 +1,11 @@
 TEAM MEETING UPDATE 10/15/2021
 
+- Have package version by Sunday evening
+- Tuesday CODE FREEZE
+___________________________________________________________________________________________________________________________________________
+
+TEAM MEETING 10/15/2021
+
 Scrum Meeting
 
 - Instruments
@@ -20,7 +26,7 @@ Scrum Meeting
 
 ___________________________________________________________________________________________________________________________________________
 
-TEAM MEETING UPDATE 10/14/2021
+TEAM MEETING 10/14/2021
 
 Scrum Meeting
 
@@ -44,7 +50,7 @@ Scrum Meeting
   - Next step: Testing for JS and rest of collaboration
 ___________________________________________________________________________________________________________________________________________
 
-TEAM MEETING UPDATE 10/13/2021
+TEAM MEETING 10/13/2021
 
 Scrum Meeting
 
