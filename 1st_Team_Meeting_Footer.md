@@ -1,3 +1,25 @@
+TEAM MEETING UPDATE 10/15/2021
+
+Scrum Meeting
+
+- Instruments
+  - Progress on guitar, working on clicking one fret per string
+  - Progress on piano, working on testing
+  - Started on testing
+
+- Song Database
+  - Great progress on songs 
+
+- Cord Book
+  - Great progress overall
+  - Roadblock on scratch org
+
+- Song Player
+  - Waiting on guitar sounds
+  - Some roadblocks on some sounds and auto strummer 
+
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING UPDATE 10/14/2021
 
 Scrum Meeting
@@ -21,6 +43,7 @@ Scrum Meeting
   - Integrated audio package for piano
   - Next step: Testing for JS and rest of collaboration
 ___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING UPDATE 10/13/2021
 
 Scrum Meeting
