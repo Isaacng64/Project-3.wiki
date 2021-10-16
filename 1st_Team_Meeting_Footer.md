@@ -16,7 +16,7 @@ Scrum Meeting
 - Song Database
   - Great progress on songs 
 
-- Cord Book
+- Chord Book
   - Great progress overall
   - Roadblock on scratch org
 
