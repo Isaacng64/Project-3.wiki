@@ -1,3 +1,27 @@
+TEAM MEETING 10/18/2021
+
+Scrum Meeting
+
+- Instruments
+  - Audio player working
+  - Piano testing implemented
+  - Worked on testing for Bass/Guitar
+  - Roadblock: TypeError on testing
+
+- Song Database
+  - Testing on Apex classes in packages
+
+- Chord Book
+  - Finished everything over the weekend
+  - Touch up on styling
+
+- Song Player
+  - Finished everything
+  - Some concerns with color schemes
+
+Note:
+- Most everyone needs to work on Testing
+___________________________________________________________________________________________________________________________________________
 TEAM MEETING UPDATE 10/15/2021
 
 - Have package version by Sunday evening
