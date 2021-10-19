@@ -7,8 +7,6 @@ Components:
 
 	AudioPlayer:
 		
-		 #talk about properties of the class and its construction here before api exposed methods
-		
 		The AudioPlayer has the main responsibility of receiving calls to actually play sound samples, and playing them. It is constructed with
 		the help of the audio-builder helper file. The audio-builder fills the dictionaries (passed by ref.) of the AudioPlayer with PlayerWrappers,
 		for each note of each instrument. The fully constructed dictionaries are organized by instrument, and then by that instrument's file structure
