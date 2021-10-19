@@ -1,3 +1,26 @@
+TEAM MEETING 10/19/2021
+
+Scrum Meeting 
+
+- Instrument 
+  - Testing
+  - Studying to match style guides
+  - Matching style guides
+
+- Song Database
+  - Finished testing
+  - Container application 
+
+- Chord Book
+  - Finished testing
+
+- Song Player
+  - Styling done
+  - Container application
+
+Retrospective:
+  - Everyone talked about what they were able to work on and what improvements could have been made.
+___________________________________________________________________________________________________________________________________________
 TEAM MEETING 10/18/2021
 
 Scrum Meeting
