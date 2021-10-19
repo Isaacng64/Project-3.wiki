@@ -5,7 +5,7 @@ is using the Soundboard component, which is mostly a container to facilitate com
 
 Components:
 
-   AudioPlayer:
+         AudioPlayer:
 		
 		The AudioPlayer has the main responsibility of receiving calls to actually play sound samples, and playing them. It is constructed with
 		the help of the audio-builder helper file. The audio-builder fills the dictionaries (passed by ref.) of the AudioPlayer with PlayerWrappers,
