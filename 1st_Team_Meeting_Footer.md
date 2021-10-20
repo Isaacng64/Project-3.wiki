@@ -1,3 +1,26 @@
+TEAM MEETING 10/20/2021
+
+Scrum Meeting
+
+- Instruments 
+  - Working on presentation 
+  - Studying for PD1
+  - Documentation
+
+- Song Database
+  - Working on Presentation
+  - Finished application with concern on performance 
+
+- Chord Book
+  - Documentation
+  - Interview prep
+  - Studying for PD1
+
+- Sound Player
+  - Documentation 
+  - Interview prep
+___________________________________________________________________________________________________________________________________________
+
 TEAM MEETING 10/19/2021
 
 Scrum Meeting 
